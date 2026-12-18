@@ -1,18 +1,25 @@
-# CoSoft Runner v0.1.2 + CoSoft CLI v0.16.1
+# CoSoft Runner v0.1.3 + CoSoft CLI v0.16.1
 
-Initial public distribution of CoSoft-Acode.
+## Changes
 
-- Compiles and runs files and projects through the Alpine terminal in Acode.
-- Modular selection and diagnostics for 15 languages.
-- CLI 0.16.1 fixes package-install simulation on clean Alpine installations.
-- Runner 0.1.2 accepts stable CLI 0.16.x patches and provides read-only diagnostics for pending language transactions.
-- Tested installation on a second Android device with Alpine 3.21.10 aarch64; C, Python and Lua verified in that environment.
-- Free of charge; MIT license and original Runner attributions included.
+- Public Runner source and build instructions under MIT in the CoSoft-Acode repository; plugin metadata now includes the repository link.
+- Interactive Alpine startup is visible when a shell or SSH prompt needs input. Users can cancel the startup wait before commands are sent; settings are restored when the prompt is ready.
+- Fix Bash command substitution for Build, Run, Play and project dependencies. Disabled or unavailable required languages are rejected before execution.
+- Preserve the plugin ID, original credits, icon, free price and stable CLI 0.16.x compatibility. CLI 0.16.1 is unchanged and recommended.
 
-**Installation:** download the named CLI TAR, Runner ZIP and SHA256SUMS. Check the hashes and follow the README and CLI public guide. Install CLI before Runner.
+## Verification
 
-## Español
+- 10 simulated startup and integration cases passed.
+- 41 real Bash executions with a simulated CLI covered enabled/disabled languages, file and project operations, and error handling.
+- Physical Android tests reported 7/7 pass for inventory, deselection/reselection, C/Python/Lua Play and project execution. Interactive SSH startup and cancellation were physically checked during the preceding candidate; that code is unchanged.
+- Independent source rebuild reproduced all entries of the final ZIP.
 
-Primera distribucion publica de CoSoft-Acode. Instala CoSoft CLI 0.16.1 antes de CoSoft Runner 0.1.2. El plugin admite la serie estable CLI 0.16.x; se recomienda 0.16.1. Lee la guia incluida y habilita solo los lenguajes que necesites.
+Tested build toolchain: Node.js v22.23.5 / npm 10.9.1
+
+## Installation / Instalación
+
+Download the CLI TAR, Runner ZIP and SHA256SUMS, verify the hashes and follow the repository README. If CLI 0.16.1 is already installed, retain it and update Runner. After importing the ZIP, restart Acode.
+
+Descarga los tres archivos, verifica sus hashes y sigue el README. El CLI 0.16.1 no cambia. El Runner muestra la terminal si se solicita interacción y corrige Play para lenguajes seleccionados.
 
 GitHub Source code archives are not the installable packages.

@@ -1,0 +1,22 @@
+{
+  "name": "cosoft-runner",
+  "version": "0.1.3",
+  "description": "CoSoft CLI integration for Acode",
+  "main": "src/main.js",
+  "author": "Gilson Chariguaman (CoSoft)",
+  "license": "MIT",
+  "dependencies": {
+    "@types/ace": "^0.0.52",
+    "acode-plugin-types": "^1.11.7-patch.2",
+    "html-tag-js": "^2.4.15"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.8",
+    "jszip": "^3.10.1"
+  },
+  "scripts": {
+    "dev": "node esbuild.config.mjs --serve",
+    "build": "node esbuild.config.mjs"
+  },
+  "browserslist": "cover 100%,not android < 5"
+}
